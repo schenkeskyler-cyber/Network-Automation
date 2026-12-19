@@ -60,3 +60,20 @@ Main playbooks: One for all router configurations, one for all switch configurat
 Additional smaller playbooks: Task-specific updates as needed
 
 Router playbooks configured IPs, routing, and static routes; switch playbooks handled VLANs, port assignments, and port security. All configurations were applied via Cisco-specific Ansible modules. Verification was done using IOS commands (show run, show ip interface brief, show ip route) to ensure accuracy and consistency.
+
+
+## Repository guide
+
+| Path | Purpose |
+| --- | --- |
+| [playbooks/](playbooks/) | Ansible automation playbooks |
+| [inventory/](inventory/) | Lab device inventory |
+| [commands/](commands/) | Network configuration and verification commands |
+| [docs/](docs/) | Supporting project documentation |
+| [ansible.cfg](ansible.cfg) | Ansible configuration |
+
+## Reproducibility and safety
+
+This is an academic group project, not a production-ready deployment. Review the inventory, connection settings and playbooks before executing anything. Use an isolated lab and your own authorized devices; never commit real credentials. Current compatibility and repeatability have not been independently revalidated.
+
+Documentation navigation and safety notes were added with AI assistance; the original team contribution descriptions above are retained.
